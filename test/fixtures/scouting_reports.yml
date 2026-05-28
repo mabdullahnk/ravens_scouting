@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  player_name: MyString
+  position: MyString
+  college: MyString
+  age: 1
+  height: MyString
+  weight: 1
+  evaluation: MyText
+  grade: MyString
+
+two:
+  player_name: MyString
+  position: MyString
+  college: MyString
+  age: 1
+  height: MyString
+  weight: 1
+  evaluation: MyText
+  grade: MyString
