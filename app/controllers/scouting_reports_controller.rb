@@ -49,12 +49,15 @@ class ScoutingReportsController < ApplicationController
 
   # DELETE /scouting_reports/1 or /scouting_reports/1.json
   def destroy
-    @scouting_report.destroy!
+    @scouting_report.soft_delete
+    redirect_to scouting_reports_path, notice: "Report deleted."
+  end
 
-    respond_to do |format|
-      format.html { redirect_to scouting_reports_path, notice: "Scouting report was successfully destroyed.", status: :see_other }
-      format.json { head :no_content }
-    end
+  def restore
+    # unscoped lets us find deleted records that default_scope hides
+    @scouting_report = ScoutingReport.unscoped.find(params[:id])
+    @scouting_report.restore
+    redirect_to scouting_reports_path, notice: "Report restored."
   end
 
   private
