@@ -1,5 +1,11 @@
 <div id="<%= dom_id scouting_report %>" class="report-info">
-  <div class="report-columns">
+  <div class="report-columns <%= 'has-image' if scouting_report.player_image.attached? %>">
+    <% if scouting_report.player_image.attached? %>
+      <div class="report-player-image">
+        <%= image_tag scouting_report.player_image, class: "player-image" %>
+      </div>
+    <% end %>
+
     <div class="report-player-details">
       <div><strong>Player Name:</strong> <%= scouting_report.player_name %></div>
       <div><strong>Position:</strong> <%= scouting_report.position %></div>
@@ -15,4 +21,3 @@
     </div>
   </div>
 </div>
-

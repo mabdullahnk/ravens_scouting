@@ -65,6 +65,6 @@ class ScoutingReportsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def scouting_report_params
-      params.expect(scouting_report: [ :player_name, :position, :college, :age, :height, :weight, :evaluation, :grade ])
+      params.expect(scouting_report: [ :player_name, :position, :college, :age, :height, :weight, :evaluation, :grade, :player_image ])
     end
 end
