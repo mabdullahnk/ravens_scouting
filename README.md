@@ -20,12 +20,14 @@ A Ruby on Rails application for creating and managing football scouting reports.
 5. Set up the database: rails db:migrate db:seed
 6. Visit <http://localhost:3000/scouting_reports>
 
+```
 git clone <https://github.com/mabdullahnk/ravens_scouting.git>
 cd ravens_scouting
 bundle install
 rails db:migrate
 rails db:seed
 rails server
+```
 
 No additional configuration or external services required. The app uses SQLite, which is included by default.
 
