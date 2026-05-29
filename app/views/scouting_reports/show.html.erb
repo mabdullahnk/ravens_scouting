@@ -1,10 +1,12 @@
 <p style="color: green"><%= notice %></p>
 
-<%= render @scouting_report %>
+<%= render @scouting_report%>
 
-<div>
-  <%= link_to "Edit this scouting report", edit_scouting_report_path(@scouting_report) %> |
-  <%= link_to "Back to scouting reports", scouting_reports_path %>
+<div class="show-actions">
+  <%= button_to "Destroy this scouting report", @scouting_report, method: :delete, class: "btn-outline delete-btn" %>
+</div>
 
-  <%= button_to "Destroy this scouting report", @scouting_report, method: :delete %>
+<div class="show-actions">
+  <%= link_to "Edit this scouting report", edit_scouting_report_path(@scouting_report), class: "btn-outline" %>
+  <%= link_to "Back to scouting reports", scouting_reports_path, class: "btn-outline" %>
 </div>

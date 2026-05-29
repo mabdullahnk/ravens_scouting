@@ -1,16 +1,16 @@
 <p style="color: green"><%= notice %></p>
 
-<% content_for :title, "Scouting reports" %>
+<% content_for :title, "Scouting Reports" %>
 
-<h1>Scouting reports</h1>
+<h1>Scouting Reports</h1>
 
 <div id="scouting_reports">
   <% @scouting_reports.each do |scouting_report| %>
-    <%= render scouting_report %>
-    <p>
-      <%= link_to "Show this scouting report", scouting_report %>
-    </p>
+    <div class="report">
+      <%= render scouting_report %>
+      <%= link_to "Show this scouting report", scouting_report, class: "btn-outline" %>
+    </div>
   <% end %>
 </div>
 
-<%= link_to "New scouting report", new_scouting_report_path %>
+<%= link_to "New scouting report", new_scouting_report_path, class: "btn-outline" %>
