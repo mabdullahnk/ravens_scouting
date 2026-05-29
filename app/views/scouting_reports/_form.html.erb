@@ -18,7 +18,9 @@
 
   <div>
     <%= form.label :position, style: "display: block" %>
-    <%= form.text_field :position %>
+    <%= form.select :position,
+    ["QB", "RB", "WR", "TE", "OL", "DL", "LB", "CB", "S", "K", "P"],
+    { prompt: "Select Position" }%>
   </div>
 
   <div>
@@ -48,10 +50,18 @@
 
   <div>
     <%= form.label :grade, style: "display: block" %>
-    <%= form.text_field :grade %>
+    <%= form.select :grade,
+    ["0-4.9 (Training Camp Invite; UDFA)", "5.0-5.4 (Longshot to make roster; UDFA)", 
+    "5.5-5.9 (Should make roster; UDFA)", "6.0-6.4 (Fringe backup potential; 7th round)", 
+    "6.5-6.9 (Career Backup/Rotational Player; 5th-6th round)", "7.0-7.4 (Future Role Player/Spot Starter; 4th round)", 
+    "7.5-7.9 (Potential NFL Starter; 2nd-3rd round)", "8.0-8.4 (Immediate NFL Starter; 1st-2nd round)", 
+    "8.5-8.9 (Immediate Impact NFL Starter; 1st round)", "9.0-9.4 (Potential All-Pro; Top-10 Overall)",
+    "9.5-9.9 (Hall of Fame Talent; Top-3 Overall)", "10.0 (Generational Prospect; No. 1 Overall)"], 
+    { prompt: "Select Grade" }%>
   </div>
 
   <div>
     <%= form.submit %>
+
   </div>
 <% end %>
