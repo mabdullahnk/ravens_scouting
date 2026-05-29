@@ -53,6 +53,12 @@ class ScoutingReportsController < ApplicationController
     redirect_to scouting_reports_path, notice: "Report deleted."
   end
 
+  def hard_delete
+    @scouting_report = ScoutingReport.unscoped.find(params[:id])
+    @scouting_report.destroy
+    redirect_to scouting_reports_path, notice: "Report permanently deleted."
+  end
+
   def restore
     # unscoped lets us find deleted records that default_scope hides
     @scouting_report = ScoutingReport.unscoped.find(params[:id])

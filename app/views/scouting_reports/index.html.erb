@@ -20,7 +20,11 @@
     <% deleted_reports.each do |report| %>
       <div class="deleted-report-row">
         <span><%= report.player_name %> — <%= report.position %></span>
-        <%= button_to "Undo", restore_scouting_report_path(report), method: :patch, class: "btn-outline" %>
+        <div class="deleted-report-actions">
+          <%= button_to "Undo", restore_scouting_report_path(report), method: :patch, class: "btn-outline" %>
+          <%= button_to "Delete Permanently", hard_delete_scouting_report_path(report), method: :delete, data: { turbo_confirm: "Are you sure? This cannot be undone." }, class: "btn-outline btn-danger" %>
+        </div>
+      </div>
       </div>
     <% end %>
   </div>

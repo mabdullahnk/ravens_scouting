@@ -161,3 +161,8 @@ form div {
 .new-btn {
   margin-top: 8px;
 }
+
+.deleted-report-actions {
+  display: flex;
+  gap: 8px;
+}
