@@ -47,5 +47,6 @@ I used Claude throughout this project as a learning tool since I had no prior ex
 - Debugging syntax errors in ERB templates
 - Setting up Active Storage for image uploads
 - Implementing soft delete with restore functionality
+- Creating tests that are effective and have good coverage
 
 AI was used to supplement my learning and I made sure to review and understand any AI generated responses.
