@@ -1,6 +1,6 @@
-# Baltimore Ravens Scouting Report Tool for Football System Developer Position
+# Baltimore Ravens Scouting Report Tool
 
-A Ruby on Rails application for creating and managing football scouting reports.
+A Ruby on Rails application for creating and managing football scouting reports. This is part of my application for the Baltimore Ravens Football Systems Developer Position.
 
 ## Features
 
@@ -24,16 +24,16 @@ No additional configuration or external services required. The app uses SQLite, 
 
 ## What I'd Add Next
 
-- **User authentication** — scouts log in with their own accounts so reports are attributed to a specific evaluator
-- **Search and filtering** — filter reports by position, grade, college, or scout
-- **Draft board view** — a ranked aggregate of all reports to visualize the full board at a glance
-- **PDF export** — generate a printable one-page report for each player
-- **Report versioning** — track edits over time so scouts can see how their evaluation of a player changed
-- **Role-based access** — different permissions for scouts, coaches, and front office staff
+- **User authentication**: scouts log in with their own accounts so reports are attributed to a specific evaluator
+- **Search and filtering**: filter reports by position, grade, college, or scout
+- **Draft board view**: a ranked aggregate of all reports to visualize the full board at a glance
+- **PDF export**: generate a printable one-page report for each player
+- **Report versioning**: track edits over time so scouts can see how their evaluation of a player changed
+- **Role-based access**: different permissions for scouts, coaches, and front office staff
 
 ## AI Usage
 
-I used Claude (Anthropic) throughout this project as a learning tool since I had no prior experience with Ruby on Rails. Specifically:
+I used Claude throughout this project as a learning tool since I had no prior experience with Ruby on Rails. Specifically:
 
 - Learning Rails conventions and the MVC pattern
 - Understanding what scaffold generates and why
@@ -41,4 +41,4 @@ I used Claude (Anthropic) throughout this project as a learning tool since I had
 - Setting up Active Storage for image uploads
 - Implementing soft delete with restore functionality
 
-I reviewed and understood every line of code before using it, and made deliberate decisions about structure and features throughout the build.
+AI was used to supplement my learning and I made sure to review and understand any AI generated responses.
