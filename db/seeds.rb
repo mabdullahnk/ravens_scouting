@@ -1,3 +1,5 @@
+ScoutingReport.unscoped.destroy_all
+
 reports = [
   {
     player_name: "Lamar Jackson",
